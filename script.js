@@ -1,5 +1,5 @@
 
-const apiKey = "d14a47c0fa0d275e3ea8de3b2bf7324b";
+const apiKey = "YOUR_API_KEY";
 
 async function getWeather() {
 
